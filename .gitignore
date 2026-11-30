@@ -1,0 +1,4 @@
+bin/
+*.class
+received_files/
+chat_log.txt
